@@ -11,10 +11,12 @@ absurdity played dead straight, the laugh in the last few words);
 originality (an unexpected product/person pair, not the comb and
 the bald man retold); and economy inside 199 characters.
 
-The line pitches a wallet to a kangaroo, the one buyer already
-carrying a built-in pouch. It opens with the price and the
-features a real listing would name, then closes on the one
-feature no pouch can offer: a strict no-joey policy.
+The line pitches a wall-mounted extinguisher to a dragon,
+the one buyer who is himself the fire risk. It opens on the
+consequence a salesman would name first — one sneeze
+redecorates the cave — states a plain $29 price, and saves
+the laugh for the rating no ordinary extinguisher carries:
+rated for dragonfire.
 """
 
 import os
@@ -23,8 +25,8 @@ import sys
 # One line, at most 199 characters: a real offer, dead straight,
 # with the laugh saved for the last few words.
 LINE = (
-    "Ma'am, this $14.99 wallet has a zip, three card slots, "
-    "and — unlike your pouch — a strict no-joey policy."
+    "One sneeze and the cave redecorates itself, sir — "
+    "this wall-mounted extinguisher is $29 and rated for dragonfire."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
