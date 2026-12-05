@@ -11,12 +11,12 @@ absurdity played dead straight, the laugh in the last few words);
 originality (an unexpected product/person pair, not the comb and
 the bald man retold); and economy inside 199 characters.
 
-The line pitches a wall-mounted extinguisher to a dragon,
-the one buyer who is himself the fire risk. It opens on the
-consequence a salesman would name first — one sneeze
-redecorates the cave — states a plain $29 price, and saves
-the laugh for the rating no ordinary extinguisher carries:
-rated for dragonfire.
+The line pitches running shoes to a tortoise, the one
+buyer whose whole legend is winning slowly. It opens on
+the grievance a salesman would name first — the hare is
+still telling that story — states a plain $39 price, and
+saves the laugh for the promise no shoe should need to
+make a tortoise: these end the rematch.
 """
 
 import os
@@ -25,8 +25,8 @@ import sys
 # One line, at most 199 characters: a real offer, dead straight,
 # with the laugh saved for the last few words.
 LINE = (
-    "One sneeze and the cave redecorates itself, sir — "
-    "this wall-mounted extinguisher is $29 and rated for dragonfire."
+    "The hare is still telling that story, sir. "
+    "These $39 running shoes end the rematch."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
